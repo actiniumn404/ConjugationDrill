@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spanish Verb Conjugation Trainer</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Setup screen ===== -->
+<div id="setup" class="screen">
+  <h1>Conjugation Trainer</h1>
+
+  <fieldset>
+    <legend>Tenses</legend>
+    <div class="checkbox-grid">
+      <label><input type="checkbox" name="tense" value="presente" checked> Presente de indicativo</label>
+      <label><input type="checkbox" name="tense" value="preterito" checked> Pret&eacute;rito indefinido</label>
+      <label><input type="checkbox" name="tense" value="imperfecto" checked> Pret&eacute;rito imperfecto</label>
+      <label><input type="checkbox" name="tense" value="futuro" checked> Futuro simple</label>
+      <label><input type="checkbox" name="tense" value="condicional" checked> Condicional simple</label>
+      <label><input type="checkbox" name="tense" value="subjuntivo" checked> Presente de subjuntivo</label>
+      <label><input type="checkbox" name="tense" value="subjuntivo_imp" checked> Imperfecto de subjuntivo</label>
+      <label><input type="checkbox" name="tense" value="participio" checked> Participio</label>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>Verb type</legend>
+    <div class="checkbox-grid row">
+      <label><input type="checkbox" name="type" value="ar" checked> -ar</label>
+      <label><input type="checkbox" name="type" value="er" checked> -er</label>
+      <label><input type="checkbox" name="type" value="ir" checked> -ir</label>
+      <label><input type="checkbox" name="type" value="irregular" checked> Irregular</label>
+    </div>
+  </fieldset>
+
+  <button id="startBtn" class="btn primary">Start Practice</button>
+</div>
+
+<!-- ===== Practice screen ===== -->
+<div id="practice" class="screen hidden">
+  <div id="card">
+    <div id="prompt" class="hidden-text">Listen carefully&hellip;</div>
+    <div id="answer"></div>
+  </div>
+
+  <div class="card-actions">
+    <button id="repeatBtn" class="btn secondary">Repeat</button>
+    <button id="showPromptBtn" class="btn secondary">Show Prompt</button>
+  </div>
+
+  <button id="mainBtn" class="btn primary">Reveal Answer</button>
+
+  <button id="backBtn" class="btn link">Back to Settings</button>
+</div>
+
+<script src="verbs.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
